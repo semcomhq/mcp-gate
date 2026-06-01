@@ -1,0 +1,48 @@
+{
+  "name": "@semcomhq/mcp-gate",
+  "version": "0.1.0",
+  "description": "A transparent MCP supervisor that bounds an unmodifiable server (and its whole dependency tree) without auditing it: env firewall, egress allowlist proxy, and MCP-argument gating — policy decided by verified caps. Tier-A (userland) core. Zero runtime dependencies.",
+  "bin": {
+    "mcp-gate": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "sandbox",
+    "supply-chain",
+    "ssrf",
+    "least-privilege",
+    "proxy"
+  ],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/semcomhq/mcp-gate.git"
+  },
+  "homepage": "https://github.com/semcomhq/mcp-gate#readme",
+  "bugs": {
+    "url": "https://github.com/semcomhq/mcp-gate/issues"
+  },
+  "author": "Apilify"
+}
